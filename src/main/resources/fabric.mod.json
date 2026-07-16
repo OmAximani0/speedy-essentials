@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "speedyessentials",
+	"version": "${version}",
+	"name": "Speedy Essentials",
+	"description": "This is an simple speed-runner & hunter gameplay essential mod",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://omaximani.dev/",
+		"sources": "https://github.com/OmAximani0/speedy-essentials"
+	},
+	"license": "MIT-License",
+	"icon": "assets/speedyessentials/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.omaximani.speedyessentials.SpeedyEssentials"
+		],
+		"fabric-datagen": [
+			"dev.omaximani.speedyessentials.SpeedyEssentialsDataGenerator"
+		]
+	},
+	"mixins": [
+		"speedyessentials.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
